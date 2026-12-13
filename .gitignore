@@ -1,0 +1,12 @@
+dist/
+*.exe
+bin/
+obj/
+test-output/
+*_out.txt
+*_out*.txt
+direct-out.txt
+test_run.txt
+run-out.txt
+*-out.txt
+*-out*.txt
