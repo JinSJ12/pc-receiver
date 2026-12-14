@@ -1,5 +1,7 @@
 # 번역 자막 수신 (Windows)
 
+> **이 저장소는 보관(archived)되었습니다.** 최신 코드는 [JinSJ12/caption-translator](https://github.com/JinSJ12/caption-translator)의 `pc-receiver/` 폴더에서 계속 관리됩니다.
+
 태블릿(안드로이드) 또는 아이폰 앱이 번역한 자막을 PC에서 받아 보는 앱입니다.
 번역은 하지 않고 받아서 보여줍니다. 원할 때 내 마이크를 서버로 보낼 수 있습니다.
 
